@@ -29,9 +29,31 @@ public class Exoplanet {
         return atmosphereType;
     }
 
+    public int calculateHabitabilityScore() {
+    int score = 0;
+
+    // Distance logic (Goldilocks zone)
+    if (this.distanceFromStar >= 0.8 && this.distanceFromStar <= 1.2) {
+        score += 50;
+    }
+
+    // Mass logic (Requires enough gravity, but not too much)
+    if (this.mass >= 0.5 && this.mass <= 2.0) {
+        score += 30;
+    }
+
+    // Note: Using .equalsIgnoreCase() so it catches "oxygen-nitrogen" or "Oxygen-Nitrogen"
+    if (this.atmosphereType != null && this.atmosphereType.equalsIgnoreCase("Oxygen-Nitrogen")) {
+        score += 20;
+    }
+
+    // Return the final score
+    return score;
+}
+
     @Override
     public String toString() {
-        return String.format("Planet: %s | Distance: %.2f AU | Mass: %.2f Earths | Atmosphere: %s", 
-                             name, distanceFromStar, mass, atmosphereType);
+        return String.format("Planet: %s | Distance: %.2f AU | Mass: %.2f Earths | Atmosphere: %s | Habitability Score: %d/100", 
+                            name, distanceFromStar, mass, atmosphereType, calculateHabitabilityScore());
     }
 }
