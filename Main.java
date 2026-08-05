@@ -20,7 +20,7 @@ public class Main {
             System.out.println("3. Exit");
             System.out.print("Choose an option (1-3): ");
 
-            String choice = scanner.nextLine();
+            String choice = scanner.nextLine().trim();
 
             switch (choice) {
                 case "1":
