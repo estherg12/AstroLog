@@ -1,7 +1,4 @@
 import java.util.Scanner;
-import java.util.ArrayList;
-import java.io.FileWriter;
-import java.io.IOException;
 
 public class Main {
     public static void main(String[] args) {
@@ -12,13 +9,14 @@ public class Main {
 
         System.out.println("Welcome to the AstroLog Exoplanet Tracker!");
 
-        // Task 2: Create the while loop for the menu
+        // Create the while loop for the menu
         while (running) {
             System.out.println("\n--- Main Menu ---");
             System.out.println("1. Add Planet");
             System.out.println("2. View All");
-            System.out.println("3. Exit");
-            System.out.print("Choose an option (1-3): ");
+            System.out.println("3. Find Habitable Candidates");
+            System.out.println("4. Exit");
+            System.out.print("Choose an option (1-4): ");
 
             String choice = scanner.nextLine().trim();
 
@@ -42,21 +40,23 @@ public class Main {
                     break;
                     
                 case "2":
-                    // Call the registry's display method
                     registry.displayAllPlanets();
                     break;
                     
                 case "3":
-                    // Trigger export on exit
+                    registry.findHabitablePlanets();
+                    break;
+                    
+                case "4":
                     System.out.println("Saving data...");
                     registry.exportToCSV(); 
-                    
                     System.out.println("Shutting down AstroLog. Goodbye!");
                     running = false;
                     break;
                     
                 default:
-                    System.out.println("Invalid option. Please enter 1, 2, or 3.");
+                    System.out.println("Invalid option. Please enter 1, 2, 3, or 4.");
+            
             }
         }
         
