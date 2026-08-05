@@ -1,4 +1,7 @@
 import java.util.Scanner;
+import java.util.ArrayList;
+import java.io.FileWriter;
+import java.io.IOException;
 
 public class Main {
     public static void main(String[] args) {
@@ -44,7 +47,10 @@ public class Main {
                     break;
                     
                 case "3":
-                    // Break the loop
+                    // Trigger export on exit
+                    System.out.println("Saving data...");
+                    registry.exportToCSV(); 
+                    
                     System.out.println("Shutting down AstroLog. Goodbye!");
                     running = false;
                     break;
