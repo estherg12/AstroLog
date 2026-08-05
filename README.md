@@ -1,10 +1,10 @@
-# AstroLog: Exoplanet Habitability Tracker 🪐
+# AstroLog: Exoplanet Habitability Tracker
 
 AstroLog is a Java-based command-line engine that processes data about newly discovered exoplanets and calculates a "Habitability Index" to determine their likelihood of supporting life.
 
 This project was developed to demonstrate Object-Oriented Programming (OOP) principles, modern Java 8+ features, file I/O operations, and a standard Agile/GitHub project management workflow.
 
-## 🚀 Features
+## Features
 
 *   **Habitability Scoring Algorithm:** Evaluates planets based on their proximity to the Goldilocks zone (distance from star), mass, and atmospheric composition.
 *   **Advanced Data Processing:** Utilizes modern **Java Streams and Lambdas** to filter, sort, and rank the most habitable exoplanet candidates efficiently.
