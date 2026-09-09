@@ -21,7 +21,7 @@ This project was developed to demonstrate Object-Oriented Programming (OOP) prin
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/AstroLog.git](https://github.com/yourusername/AstroLog.git)
+   git clone [https://github.com/estherg12/AstroLog.git](https://github.com/estherg12/AstroLog.git)
    cd AstroLog```
 
 2. **Compile the Java files:**
